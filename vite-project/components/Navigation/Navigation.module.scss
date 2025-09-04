@@ -1,0 +1,27 @@
+a.active {
+  color: red;
+}
+.ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  background-color: bisque;
+  margin: 0;
+  padding: 0;
+  li {
+    padding: 10px 0;
+    width: 100%;
+    text-align: center;
+    a {
+      text-decoration: none;
+      color: black;
+      font-size: 24px;
+    }
+    &:hover {
+      background-color: rgba(123, 241, 241, 0.671);
+      a {
+        color: burlywood;
+      }
+    }
+  }
+}

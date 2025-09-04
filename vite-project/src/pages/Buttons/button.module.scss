@@ -1,0 +1,68 @@
+.my_custom_class {
+  font-size: 200px;
+}
+.btn {
+  cursor: pointer;
+  border: 1px solid black;
+}
+
+/* Variants */
+.primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.bordered {
+  border: 1px solid brown;
+}
+
+/* Sizes */
+.small {
+  font-size: 12px;
+  padding: 4px 10px;
+}
+
+.medium {
+  font-size: 14px;
+  padding: 10px 16px;
+}
+
+.large {
+  font-size: 16px;
+  padding: 12px 20px;
+}
+
+.rounded {
+  border-radius: 9999px;
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Loader */
+.loader {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 45%;
+
+  border: 2px solid #da1414;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+.loading {
+  position: relative;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hidden {
+  visibility: hidden;
+}

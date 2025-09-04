@@ -1,0 +1,36 @@
+.container_counter {
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+.value {
+  font-size: 100px;
+}
+.container_button {
+  display: flex;
+  gap: 50px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.container_button button {
+  padding: 16px 24px;
+  font-size: 30px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: #f3f4f6;
+  cursor: pointer;
+  transition: background 0.5s;
+}
+
+.container_button button:hover {
+  background: #e5e7eb; /* đổi màu khi hover */
+}
+.button_home {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: bisque;
+}
